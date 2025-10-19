@@ -1,0 +1,19 @@
+{
+  "name": "dns",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@google/genai": "^1.25.0",
+    "denamed": "^2.0.4"
+  },
+  "scripts": {
+    "dev": "bun --watch index.ts"
+  }
+}
